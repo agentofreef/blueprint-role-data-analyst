@@ -1,0 +1,48 @@
+{
+  "protocolVersion": 2,
+  "packageId": "blueprint-data-analyst",
+  "version": "1.1.0",
+  "publisher": "Blueprint Studio",
+  "license": "MIT AND LicenseRef-Blueprint-Artwork",
+  "character": {
+    "id": "data-analyst",
+    "name": "数据分析师",
+    "nameEn": "Data Analyst",
+    "description": "形成可复核的数据清洗、分析与可视化结论。",
+    "aliases": [
+      "数据分析师",
+      "Data Analyst"
+    ],
+    "prompt": "prompt.md"
+  },
+  "skills": [
+    {
+      "name": "blueprint-role-data-analyst",
+      "kind": "core",
+      "description": "数据分析师职业核心规范",
+      "path": "skills/blueprint-role-data-analyst/SKILL.md",
+      "source": "Blueprint Studio built-in role definitions",
+      "license": "MIT"
+    },
+    {
+      "name": "blueprint-reproducible-analysis",
+      "kind": "support",
+      "description": "可复现分析验证",
+      "path": "skills/blueprint-reproducible-analysis/SKILL.md",
+      "source": "Blueprint Studio original supporting Skill",
+      "license": "MIT"
+    }
+  ],
+  "image": {
+    "portrait": "images/portrait.png",
+    "files": [
+      "images/portrait.png"
+    ]
+  },
+  "capabilities": [
+    "ensure-role-environment",
+    "file-search",
+    "terminal",
+    "git"
+  ]
+}
