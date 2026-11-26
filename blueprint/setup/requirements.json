@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "environment": [
+    {
+      "id": "python",
+      "label": "Python",
+      "kind": "runtime",
+      "required": false
+    }
+  ],
+  "installScript": "setup/install.json"
+}
